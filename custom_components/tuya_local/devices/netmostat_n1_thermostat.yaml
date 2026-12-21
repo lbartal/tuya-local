@@ -34,6 +34,15 @@ entities:
             value: comfort
           - dps_val: antifreezing
             value: away
+      - id: 14
+        type: string
+        name: hvac_action
+        optional: true
+        mapping:
+          - dps_val: heating
+            value: heating
+          - dps_val: no_heating
+            value: idle
   - entity: lock
     translation_key: child_lock
     category: config
